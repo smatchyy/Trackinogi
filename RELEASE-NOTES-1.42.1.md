@@ -1,4 +1,4 @@
-# Trackinogi 1.42.1 — Windows tester build
+# Trackinogi 1.42.1 - Windows tester build
 
 The existing 1.42.1 single-executable build, imported unchanged for testing.
 
@@ -14,4 +14,5 @@ This is a prerelease for testers. Source availability affects live data; the in-
 
 Questions or comments: **smatchy** on Discord.
 
-ZIP SHA-256: `de68a41558cc63614b5f366c8564d81b11478fbef761640578aa7d33967da76a`
+ZIP SHA-256: `78be97cdef0985b8044161b701eb7e44682bac8ed1ad6f0e46af98f90165b804`
+
