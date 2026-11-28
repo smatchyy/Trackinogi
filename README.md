@@ -4,15 +4,17 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-**[Download Trackinogi 1.42.2 for Windows](https://github.com/smatchyy/Trackinogi/releases/download/v1.42.2/Trackinogi-1.42.2-Single-Exe.zip)**
+**[Download Trackinogi 1.42.3 for Windows](https://github.com/smatchyy/Trackinogi/releases/download/v1.42.3/Trackinogi-1.42.3-Single-Exe.zip)**
 
-[Release notes and downloads](https://github.com/smatchyy/Trackinogi/releases/tag/v1.42.2)
+[Release notes and downloads](https://github.com/smatchyy/Trackinogi/releases/tag/v1.42.3)
 
 This is a tester build. Extract the ZIP and open `Trackinogi.exe`; the first launch takes longer while the bundled files unpack. Read `READ-ME-FIRST.txt` in the ZIP.
 
 Projects, loadouts and settings are stored under `%LOCALAPPDATA%\MabinogiCompanion`. Use **Settings → Back up workspace** before replacing an older executable. Extract a new version and run it to update; your saved data is separate from the executable.
 
-Version 1.42.2 adds an update check in Settings for the single-executable build. Users of 1.42.1 need to download and run 1.42.2 once to get that feature. You can also download updates from this repository's Releases page.
+Version 1.42.3 adds saved favorite dyes with RGB/hex values and nearby palette matches, guild search with observed former members, recorded former equipment and item-ID trails, and bounded item hover lookups. Historical records reflect only snapshots the app has observed. A visual Windows UI test has not been completed for this build.
+
+The in-app update check was introduced in 1.42.2. Users of 1.42.1 need to download and run a newer build once to get that feature. You can also download updates from this repository's Releases page.
 
 ## Questions or feedback
 
