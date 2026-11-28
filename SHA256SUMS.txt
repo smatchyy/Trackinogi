@@ -1,2 +1,2 @@
 78be97cdef0985b8044161b701eb7e44682bac8ed1ad6f0e46af98f90165b804  Trackinogi-1.42.1-Single-Exe.zip
-
+28f4d318f26ab42325f7c86bc975f30bb8da1d48354431dbb9d8165fe53af82a  Trackinogi-1.42.2-Single-Exe.zip
