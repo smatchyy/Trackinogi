@@ -2,3 +2,4 @@
 28f4d318f26ab42325f7c86bc975f30bb8da1d48354431dbb9d8165fe53af82a  Trackinogi-1.42.2-Single-Exe.zip
 952f5c06da6736cbd923dfea9bf19e36327513b4f95a320c58da0719eba269ce  Trackinogi-1.43.0-Single-Exe.zip
 1207df85be10f89e53c5c32e3941538213ecbb7c9b54bac82f53eb324faaf787  Trackinogi-1.43.1-Single-Exe.zip
+fde113fa2e64d08a139eed2f2605feaf9037dfe33f662c95f12f82609f4c6104  Trackinogi-1.43.2-Single-Exe.zip
