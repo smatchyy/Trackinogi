@@ -4,17 +4,17 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-**[Download Trackinogi 1.43.3 for Windows](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.3/Trackinogi-1.43.3-Single-Exe.zip)**
+**[Download Trackinogi 1.43.12 for Windows](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.12/Trackinogi-1.43.12-Single-Exe.zip)**
 
-[Release notes and downloads](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.3)
+[Release notes and all downloads](https://github.com/smatchyy/Trackinogi/releases/latest)
 
-This is a tester build. Extract the ZIP and open `Trackinogi.exe`; the first launch takes longer while the bundled files unpack. Read `READ-ME-FIRST.txt` in the ZIP.
+Extract the ZIP and open `Trackinogi.exe`. The first launch may take longer while the included runtime unpacks. Read `READ-ME-FIRST.txt` in the ZIP.
 
-Projects, dyes, loadouts and settings are stored under `%LOCALAPPDATA%\MabinogiCompanion`. Use **Settings → Back up workspace** before replacing an older executable. Extract a new version and run it to update; your saved data is separate from the executable.
+Projects, dyes, loadouts and settings are stored under `%LOCALAPPDATA%\MabinogiCompanion`, separately from the executable. Use **Settings → Back up workspace** before replacing an older executable.
 
-Version 1.43.3 adds a clearer upgrade comparison table and applicable stat summary, named Music Buff Effect calculations in folders, and Mabinogi World Wiki-first item icons with fallbacks. The region tab is labeled KR Test Server Updates. The updater-compatible ZIP contains the executable and README. Automated checks and a Windows build passed; the new controls and live icon retrieval have not been visually verified in the Windows app, and live MabiBase GraphQL behavior remains unconfirmed.
+**Updating from 1.43.11 or earlier:** The old app's update prompt may show **Open GitHub** instead of **Update now**. Download and extract 1.43.12 manually once, then launch its `Trackinogi.exe` (and update an older shortcut if needed). Version 1.43.12 fixes the in-app install button for later releases.
 
-The in-app update check was introduced in 1.42.2. Users of 1.42.1 need to download and run a newer build once to get that feature. You can also download updates from this repository's Releases page.
+Version 1.43.12 also updates Character Lookup's Notable Gear: Soluna Blade appears under **Weapons** alongside Soul Liberator weapons, and Fleur's Tiara has its own entry. See the [release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.12) for details.
 
 ## Questions or feedback
 
