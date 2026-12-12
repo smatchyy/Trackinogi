@@ -4,6 +4,8 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
+Latest approved release: **v1.43.60**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
 On the release page, expand **Assets** and download the `Trackinogi-...-Single-Exe.zip` file. Extract both `Trackinogi.exe` and `READ-ME-FIRST.txt` into a permanent folder, then run the executable. Do not run it directly from inside a ZIP or archive manager. The first launch may take longer while the included runtime unpacks.
