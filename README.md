@@ -4,13 +4,13 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-Latest approved release: **v1.43.62**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+Latest approved release: **v1.43.63**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
 
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
-[Download the v1.43.62 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.62/Trackinogi-1.43.62-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.62)
+[Download the v1.43.63 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.63/Trackinogi-1.43.63-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.63)
 
-Channel Health gives recent measurements more weight. Optional live monitoring continues across tabs and while minimized. Use **Stop stability** to return to regular monitoring or **Pause monitor** to stop checks.
+Channel Health uses TCP measurements to recommend a channel. **Measure Stability** keeps recommendations current beyond 15 minutes, across tabs and while minimized. **Refresh Recommendation** uses existing measurements without extra network requests. The 30-minute share shows how often each channel held the recommendation.
 
 On the release page, expand **Assets** and download the `Trackinogi-...-Single-Exe.zip` file. Extract both `Trackinogi.exe` and `READ-ME-FIRST.txt` into a permanent folder, then run the executable. Do not run it directly from inside a ZIP or archive manager. The first launch may take longer while the included runtime unpacks.
 
