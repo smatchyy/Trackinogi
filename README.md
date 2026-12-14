@@ -4,13 +4,13 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-Latest approved release: **v1.43.63**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+Latest approved release: **v1.43.66**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
 
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
-[Download the v1.43.63 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.63/Trackinogi-1.43.63-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.63)
+[Download the v1.43.66 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.66/Trackinogi-1.43.66-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.66)
 
-Channel Health uses TCP measurements to recommend a channel. **Measure Stability** keeps recommendations current beyond 15 minutes, across tabs and while minimized. **Refresh Recommendation** uses existing measurements without extra network requests. The 30-minute share shows how often each channel held the recommendation.
+**Party Split** checks coupon prices on first open and lets you compare all four NA coupons with no coupon for every sale. **Item Lookup** shows the lowest asking price per unit. **Channel Health** puts the recommendation, recent warnings and connection history together. **Taillteann Farm** defaults to Highest Profit and respects saved sorting preferences.
 
 On the release page, expand **Assets** and download the `Trackinogi-...-Single-Exe.zip` file. Extract both `Trackinogi.exe` and `READ-ME-FIRST.txt` into a permanent folder, then run the executable. Do not run it directly from inside a ZIP or archive manager. The first launch may take longer while the included runtime unpacks.
 
