@@ -4,11 +4,13 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-Latest approved release: **v1.43.66**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+Latest approved release: **v1.43.69**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
 
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
-[Download the v1.43.66 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.66/Trackinogi-1.43.66-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.66)
+[Download the v1.43.69 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.69/Trackinogi-1.43.69-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.69)
+
+**Reference** brings eight pages together, including the new **Glyphwrighting** search. Compare documented levels side by side in Glyphwrighting and Murias Relics. Calculators and other tools are now under **Misc**.
 
 **Party Split** checks coupon prices on first open and lets you compare all four NA coupons with no coupon for every sale. **Item Lookup** shows the lowest asking price per unit. **Channel Health** puts the recommendation, recent warnings and connection history together. **Taillteann Farm** defaults to Highest Profit and respects saved sorting preferences.
 
