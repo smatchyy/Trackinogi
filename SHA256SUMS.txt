@@ -12,3 +12,4 @@ b4fb563a86a75f5ea1e974f50424ab9b6ce48359b8aef04def6bc3fac9bfa059  Trackinogi-1.4
 cbcbb2f984b1f785d45884b2a736effdab7f1670d3ce5cf53cf9a4f9691800e9  Trackinogi-1.43.63-Single-Exe.zip
 fb9211bb1a973c185b002fe8166785a94729581da9c824f9194a3e4b1bdff942  Trackinogi-1.43.66-Single-Exe.zip
 b32061aca8996b33baaf4b60863b13642724e54384ded35d12b5cab6fb19ca2c  Trackinogi-1.43.69-Single-Exe.zip
+ae78e15727a798f638c5a6320b86b7a8fafe9e32c7a6bb4f42fec528855db1e1  Trackinogi-1.43.78-Single-Exe.zip
