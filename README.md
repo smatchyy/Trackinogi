@@ -4,15 +4,19 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-Latest approved release: **v1.43.78**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+Latest approved release: **v1.43.84**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
 
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
-[Download the v1.43.78 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.78/Trackinogi-1.43.78-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.78)
+[Download the v1.43.84 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.84/Trackinogi-1.43.84-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.84)
 
-**Channel Health** now shows the current Most Balanced pick alongside connection metrics and a separate 30-minute Recommendation history. See the top three channels, expand the full ranking, and choose whether monitoring and Measure Stability start at launch.
+**Projects** automatically saves owned quantities and compares whole Auction House lots with NPC purchases. Calculate a plan to see remaining gold costs, unpriced materials and obol purchases in order by character.
 
-Windows ZIP SHA-256 `ae78e15727a798f638c5a6320b86b7a8fafe9e32c7a6bb4f42fec528855db1e1`
+**Crafting estimates** reuse cached prices for 24 hours. Use the teal refresh button to request new prices. Materials start collapsed and retain their open state during refresh.
+
+**Channel Health** shows Active or Paused on both Monitor and Stability controls. It also shows the current Most Balanced pick alongside connection metrics and a separate 30-minute Recommendation history. See the top three channels, expand the full ranking, and choose whether monitoring and Measure Stability start at launch.
+
+Windows ZIP SHA-256 `fbf4d4b1eae17d931bb5f56f882129fe676708fd6b154dac9eba1dc0c7fbabd4`
 
 **Reference** brings eight pages together, including the new **Glyphwrighting** search. Compare documented levels side by side in Glyphwrighting and Murias Relics. Calculators and other tools are now under **Misc**.
 
