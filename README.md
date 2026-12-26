@@ -1,7 +1,5 @@
 # Trackinogi
 
-> **Security notice** — We withdrew v1.43.84 after a Microsoft Defender Trojan detection. Do not run that version, restore quarantined files or bypass security warnings. If you already installed it, close the app and run a full security scan. The updater does not automatically downgrade installed copies.
-
 A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooking, enchants, reforges, Erg, character lookup and loadout comparison.
 
 ## Download
