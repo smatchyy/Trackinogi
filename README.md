@@ -4,15 +4,17 @@ A Windows x64 companion for Mabinogi (NA): item lookup, crafting projects, cooki
 
 ## Download
 
-Latest approved release: **v1.43.78**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
+Latest approved release: **v1.43.86**. The Windows ZIP contains `Trackinogi.exe` and `READ-ME-FIRST.txt`.
 
 **[Get the latest Trackinogi release for Windows](https://github.com/smatchyy/Trackinogi/releases/latest)**
 
-[Download the v1.43.78 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.78/Trackinogi-1.43.78-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.78)
+[Download the v1.43.86 Windows ZIP](https://github.com/smatchyy/Trackinogi/releases/download/v1.43.86/Trackinogi-1.43.86-Single-Exe.zip) · [Release notes](https://github.com/smatchyy/Trackinogi/releases/tag/v1.43.86)
 
-**Channel Health** now shows the current Most Balanced pick alongside connection metrics and a separate 30-minute Recommendation history. See the top three channels, expand the full ranking, and choose whether monitoring and Measure Stability start at launch.
+**Crafting projects** now use owned materials and character obol balances to plan purchases, transfers and crafts. Item Lookup reuses estimates for 24 hours and flags quantities that exceed observed auction stock.
 
-Windows ZIP SHA-256 `ae78e15727a798f638c5a6320b86b7a8fafe9e32c7a6bb4f42fec528855db1e1`
+**Channel Health** shows the current Most Balanced pick alongside connection metrics and a separate 30-minute Recommendation history. See the top three channels, expand the full ranking, and choose whether monitoring and Measure Stability start at launch.
+
+Windows ZIP SHA-256 `270606634b7a9faf4488853cd281ea758a91f8919d219077e617965d6a381ce1`
 
 **Reference** brings eight pages together, including the new **Glyphwrighting** search. Compare documented levels side by side in Glyphwrighting and Murias Relics. Calculators and other tools are now under **Misc**.
 
